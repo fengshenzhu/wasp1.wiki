@@ -5,6 +5,7 @@
 - Better documentation
 - Less object creation
 - Error handling
+
 ##### Image Part
 - fit
 - cropCenter
