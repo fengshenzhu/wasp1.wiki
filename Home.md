@@ -4,7 +4,6 @@ We follow google code convention: https://google-styleguide.googlecode.com/svn/t
 ###TODO
 ##### Rest API
 - **QueryMap annotation feature:** Method parameter should accept QueryMap annotation in order to get N query params.
-- **Auth annotation:** (This should work with interceptor) Methods which has Auth annotation should automatically add auth token
 - **Log improvement:** All important lines and output should be logged and LogLevel should be adapted.
 - **Test coverage improvement:** Unit test coverage should be improved
 - **Better documentation:** Website + Javadoc should be added
@@ -16,3 +15,4 @@ We follow google code convention: https://google-styleguide.googlecode.com/svn/t
 - fit 
 - cropCenter
 - resize
+- **Load image from disk:** Wasp.Image should be able to load images from disk.
