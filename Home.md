@@ -6,6 +6,7 @@
 - Better documentation
 - Less object creation
 - Error handling
+- WaspCache improvement
 
 ##### Image Part
 - fit
