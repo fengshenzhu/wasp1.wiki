@@ -1,3 +1,6 @@
+###Code Convention
+We follow google code convention: https://google-styleguide.googlecode.com/svn/trunk/javaguide.html
+
 ###TODO
 ##### Rest API
 - **QueryMap annotation feature:** Method parameter should accept QueryMap annotation in order to get N query params.
