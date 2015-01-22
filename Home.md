@@ -1,5 +1,9 @@
 ###Code Convention
 We follow google code convention: https://google-styleguide.googlecode.com/svn/trunk/javaguide.html
+### Test & CI
+- We need to add CI system and build it.
+- We need test for each PR
+
 
 ###TODO
 ##### Rest API
