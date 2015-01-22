@@ -3,7 +3,7 @@ We follow google code convention: https://google-styleguide.googlecode.com/svn/t
 
 ###TODO
 ##### Rest API
-- **QueryMap annotation feature:** Method parameter should accept QueryMap annotation in order to get N query params.
+- Handle encoding query params
 - **Log improvement:** All important lines and output should be logged and LogLevel should be adapted. (in progress)
 - **Test coverage improvement:** Unit test coverage should be improved
 - **Better documentation:** Website + Javadoc should be added
