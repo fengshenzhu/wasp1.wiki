@@ -5,7 +5,7 @@ We follow google code convention: https://google-styleguide.googlecode.com/svn/t
 ##### Rest API
 - **Encoding:** Handle encoding query params
 - **Log improvement:** All important lines and output should be logged and LogLevel should be adapted. (in progress)
-- **SetMock Mode:** - Give users the change to select which type of mode is active (Default is real endpoints)
+- **Set Mode:** - Give users the change to select which type of mode is active (Default is real endpoints). It should be easy and extendable. I think setMode(Mode.MOCK) is a good idea. We can also introduce different modes in the future.
 - **Test coverage improvement:** Unit test coverage should be improved
 - **Better documentation:** Website + Javadoc should be added
 - **Less object creation:** We need to decrease object creation and memory usage
