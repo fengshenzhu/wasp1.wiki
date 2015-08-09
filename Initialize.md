@@ -1,8 +1,3 @@
-###Add dependency
-```groovy
-compile 'com.orhanobut:wasp:1.11'
-```
-
 ####Create a service interface
 
 ```java
