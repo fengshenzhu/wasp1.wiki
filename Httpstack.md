@@ -7,3 +7,5 @@ You can set your custom http stack instead of default. Default is OkHttp.
         .build()                        
         .create(MyService.class);   
 ```
+
+Implement WaspHttpStack interface and pass it to Wasp
