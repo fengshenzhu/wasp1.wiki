@@ -1,4 +1,4 @@
-@Header is used to add headers by using params
+**@Header** is used to add headers by using params
 
 ```java
     @GET("/repos")
@@ -8,7 +8,7 @@
     );
 ```
 
-@Headers is used to add static headers by adding to method
+**@Headers** is used to add static headers by adding to method
 
 ```java
     //Single static header
