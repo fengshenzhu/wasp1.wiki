@@ -1,0 +1,2 @@
+- 2 space indentation
+- Google code convention
