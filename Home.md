@@ -21,3 +21,6 @@ Wasp provides:
 Wasp aims :
 - There are many open issues to contribute. Get this chance to contribute and improve your knowledge!
 - We want to make something that is useful and also motivates people to contribute
+
+
+<img src='https://github.com/orhanobut/wasp/blob/master/images/wasp-diagram.png'/>
