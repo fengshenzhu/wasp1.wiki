@@ -1,4 +1,4 @@
-@Body can be used to add an object for request body. Object will be converted to json.
+**@Body** can be used to add an object for request body. Object will be converted to json.
 
 ```java
     @POST("/repos")
@@ -10,7 +10,7 @@
     service.addName(new Repo("3423",3),callback);
 ```
 
-@BodyMap can be used to add a Map object instead of creating body class. It will be converted to json. You can use @BodyMap for the simple operations which you don't want to create a class.
+**@BodyMap** can be used to add a Map object instead of creating body class. It will be converted to json. You can use @BodyMap for the simple operations which you don't want to create a class.
 
 ```java
     @POST("/repos")
