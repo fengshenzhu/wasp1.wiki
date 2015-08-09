@@ -1,4 +1,4 @@
-@Query is used to add query params
+**@Query** is used to add query params
 
 ```java
     @GET("/users/repos")
@@ -11,7 +11,7 @@
     service.fetchRepoBySearch(2,"asc", callback);
     //output url is ENDPOINT/users/repos?page=2&sort=asc
 ```
-@QueryMap is used to add query params using a map
+**@QueryMap** is used to add query params using a map
 ```java
     @GET("/users/repos")
     void fetchRepoBySearch(
