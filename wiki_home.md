@@ -1,1 +1,0 @@
-See https://github.com/orhanobut/wasp/wiki
